@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·智慧水利招采天眼"
+display_name_en: "Smart Water Procurement Radar"
+short_description: "筛选智慧水利、数字孪生及水利信息化采购"
+description: "检索智慧水利、数字孪生水利、水文监测、防洪抗旱、灌区数字化及水利工程信息化采购公告，提取采购范围、系统设备边界、项目阶段与原文依据。"
+examples_zh:
+  - "查全国近30天智慧水利、数字孪生流域和水利信息化招标公告，先看首页并按软件平台、监测设备、通信控制和集成服务分类。"
+  - "筛选安徽水文监测与山洪灾害预警采购项目，提取采购清单、技术接口、供货安装范围、预算口径、资格和截止时间。"
+  - "分析这批灌区数字化与水库监测项目，区分软件、传感器、闸门控制、通信及工程施工，列出匹配依据和待核验项。"
+examples_en:
+  - "Find nationwide smart-water, digital-twin watershed, and water-sector IT tenders from the past 30 days, starting with the first page and grouping by platforms, sensors, controls, and integration."
+  - "Screen Anhui hydrology-monitoring and flash-flood-warning procurements, extracting scope, interfaces, supply and installation, budget basis, eligibility, and deadlines."
+  - "Analyze these irrigation-digitization and reservoir-monitoring projects by software, sensors, gate control, communications, and construction, with evidence and verification gaps."
+default_prompt: "使用 $smart-water-procurement-radar 检索智慧水利采购公告，默认近30天先看首页，按平台软件、监测设备、通信控制、集成施工和运维分类，提取公告来源与待核验事项。"
+interface:
+  display_name: "保标·智慧水利招采天眼"
+  short_description: "筛选智慧水利、数字孪生及水利信息化采购"
+  default_prompt: "使用 $smart-water-procurement-radar 检索智慧水利采购公告，默认近30天先看首页，按平台软件、监测设备、通信控制、集成施工和运维分类，提取公告来源与待核验事项。"
